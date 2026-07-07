@@ -1,0 +1,32 @@
+public class Q14 {
+    public static void main(String[] args) {
+
+        int choice = 1;
+
+        switch (choice) {
+
+            case 1:
+                double r = 5;
+                System.out.println("Area = " + (3.14 * r * r));
+                break;
+
+            case 2:
+                double s = 4;
+                System.out.println("Area = " + (s * s));
+                break;
+
+            case 3:
+                double l = 5, w = 3;
+                System.out.println("Area = " + (l * w));
+                break;
+
+            case 4:
+                double b = 6, h = 4;
+                System.out.println("Area = " + (0.5 * b * h));
+                break;
+
+            default:
+                System.out.println("Invalid Choice");
+        }
+    }
+}
